@@ -3,7 +3,7 @@ name = "SigmaOS-gobject"
 tier = 2
 stability = "scaffold"
 language = "rust"
-description = "gobject component"
+description = "GObject library compatibility layer for SigmaOS"
 upstream = []
 
 [contract]
