@@ -1,5 +1,10 @@
 //! gobject — backend-dispatch library.
+//!
+//! Plus a GObject-style type system: GType registry with parent
+//! chains, interfaces, signals, and GParamSpec-validated properties.
 #![forbid(unsafe_code)]
+
+pub mod gobject;
 use std::ffi::OsString;
 use std::path::PathBuf;
 use std::process::{Command, ExitStatus};
