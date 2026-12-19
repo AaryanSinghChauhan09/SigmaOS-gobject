@@ -1,6 +1,6 @@
 ---
 name: sigmaos-gobject-maintenance
-description: Maintain SigmaOS-gobject (system): GObject library compatibility layer for SigmaOS
+description: "Maintain SigmaOS-gobject (system): GObject library compatibility layer for SigmaOS"
 ---
 
 # SigmaOS-gobject Maintenance & Parity Skill
