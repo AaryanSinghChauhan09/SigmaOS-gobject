@@ -4,7 +4,7 @@ GObject library compatibility layer for SigmaOS
 
 ## Component contract
 
-- **Provides:** component
+- **Provides:** `sigmaos-gobject`
 - **Maturity:** Implemented
 - **Language:** rust
 
